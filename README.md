@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Yahya M (`yahya-dev01`)
 
-<!--
-**yahya-dev01/yahya-dev01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Class 11 student and tinkerer from Tamil Nadu, India — building games, messing with hardware, learning C++, and breaking/fixing OSes whenever I get the chance.
 
-Here are some ideas to get you started:
+## What I'm into
+* **Game Dev:** Indie prototypes and open-world experiments in Unity 6 (URP) and HTML/WebAudio (including *Coastal Vegas* with Game Team Ant).
+* **Hardware & Robotics:** ESP32 builds, audio boards, repurposed displays, and hardware AI projects like **ATOM**.
+* **Systems & Tweaking:** Android modding (bootloaders, custom recoveries, ROMs), lightweight OS installs on older PCs, and running local quantized LLMs offline.
+* **Code & Studies:** C++ fundamentals, Maths, Physics, Chemistry, and Computer Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Repo setup
+* **Profile:** `github.com/yahya-dev01`
+* **Starter repo:** `github.com/yahya-dev01/yahya-m`
